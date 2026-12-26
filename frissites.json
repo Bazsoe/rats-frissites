@@ -1,9 +1,9 @@
 {
- "v": "1.2.0",
+ "v": "1.22.3",
  "minApp": "1.4.1",
  "mi": [
-  "Tesztfrissítés: ha ezt látod, a zárolt frissítés működik",
-  "A főmenü a program verzióját is kiírja"
+  "A Rats mostantól önálló program, új telepítővel",
+  "Telepítsd rá a régire: a mentésed és a ruháid megmaradnak"
  ],
  "fajlok": []
 }
