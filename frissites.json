@@ -1,9 +1,50 @@
 {
- "v": "1.22.3",
- "minApp": "1.4.1",
+ "v": "1.22.4",
+ "minApp": "1.2.0",
  "mi": [
-  "A Rats mostantól önálló program, új telepítővel",
-  "Telepítsd rá a régire: a mentésed és a ruháid megmaradnak"
+  "A Rats önálló program lett: a Frissítés gomb magától letölti az új telepítőt",
+  "Telepítsd rá a régire, a mentésed és a ruháid megmaradnak"
  ],
- "fajlok": []
+ "fajlok": [
+  {
+   "n": "barlow-condensed-latin-500-normal.woff2",
+   "h": "460f141ec8f6c9a1516bfd2bd9fe71656246d7a9d04a0955faf53158d8970c4c",
+   "b": 21424
+  },
+  {
+   "n": "barlow-condensed-latin-800-normal.woff2",
+   "h": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce",
+   "b": 22464
+  },
+  {
+   "n": "barlow-condensed-latin-ext-500-normal.woff2",
+   "h": "a6ff9214bfa7832cb91d246454fd48b10ef921e8af052d479fdf1f0ecb903504",
+   "b": 14180
+  },
+  {
+   "n": "barlow-condensed-latin-ext-800-normal.woff2",
+   "h": "22539b785b3cbcee08e0722ff37fa16a18e71e4482d9078f7da79da1258e7614",
+   "b": 14548
+  },
+  {
+   "n": "index.html",
+   "h": "a9c14079b706cbed35f94b39f9d9b9799400ae4036639307a7f048cceda315f8",
+   "b": 2840
+  },
+  {
+   "n": "patkany.webp",
+   "h": "5c1814e33d1faf41f39ad0e31b90d684f969d88cb8bd88558a8e5ff785151cb7",
+   "b": 59302
+  },
+  {
+   "n": "rubik-dirt-latin-400-normal.woff2",
+   "h": "a07c6f5aeac1488edd22d90c9f84767621acaec476aaf8983dd76e6b8539f09a",
+   "b": 309588
+  },
+  {
+   "n": "verzio.json",
+   "h": "0aa01e5bbf2661402cd0b49c21ada72c0df38406ced8870b9b1e7e4efeccc680",
+   "b": 15
+  }
+ ]
 }
