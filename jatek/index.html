@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="hu"><head><meta charset="utf-8"><title>Rats</title><style>
+@font-face{font-family:D;src:url(rubik-dirt-latin-400-normal.woff2)}
+@font-face{font-family:B;font-weight:500;src:url(barlow-condensed-latin-ext-500-normal.woff2)}
+@font-face{font-family:B;font-weight:500;src:url(barlow-condensed-latin-500-normal.woff2);unicode-range:U+0-FF,U+2013-2026}
+@font-face{font-family:B;font-weight:800;src:url(barlow-condensed-latin-ext-800-normal.woff2)}
+@font-face{font-family:B;font-weight:800;src:url(barlow-condensed-latin-800-normal.woff2);unicode-range:U+0-FF,U+2013-2026}
+*{box-sizing:border-box;margin:0}body{height:100vh;overflow:hidden;background:#f4b62c;color:#221711;font:500 24px/1.3 B,sans-serif;user-select:none;cursor:default}
+main{position:absolute;left:6vw;top:50%;transform:translateY(-54%);width:min(50vw,600px);z-index:1}h1{font:400 clamp(70px,11vw,150px)/.85 D}h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;margin:22px 0 10px}ol{padding-left:1.1em;margin:12px 0 22px}li{padding:3px 0 3px 6px}
+button{font:800 25px/1 B;color:#fff;background:#221711;border:0;border-radius:4px;padding:17px 26px 18px;cursor:pointer}button:hover{background:#b32a1c}#l{background:none;color:inherit;font-weight:500;font-size:20px;text-decoration:underline;padding:12px 16px}
+img{position:absolute;right:-2vw;bottom:52px;width:min(52vw,760px)}footer{position:absolute;inset:auto 0 0;height:60px;background:#221711;color:#f4b62c;padding:17px 6vw;font-size:19px}
+</style></head><body><main><h1>Rats</h1><h2 id="h">Az új Rats letöltése elindult!</h2><p>A böngésződben tölti le a <b>Rats-telepito.exe</b> fájlt (111 MB).</p>
+<ol><li>Ha kész a letöltés, indítsd el.</li><li>Ha a Windows szól: <b>További információ</b>, majd <b>Futtatás mindenképpen</b>.</li><li>Kattints végig. A mentésed és a ruháid megmaradnak.</li></ol>
+<button id="u">Letöltés újra</button><button id="l">Letöltési oldal</button></main><img src="patkany.webp" alt=""><footer>Ezt a régi programot a telepítő magától bezárja és lecseréli. Többet nem kell ilyet csinálnod.</footer>
+<script>
+const A=window.RATSAPP,E='https://github.com/Bazsoe/rats-frissites/releases/latest/download/Rats-telepito.exe',le=()=>window.open(E),h=document.getElementById('h');
+A?.kesz?.();document.getElementById('u').onclick=()=>{le();h.textContent='Az új Rats letöltése elindult!'};document.getElementById('l').onclick=()=>A?.telepito?A.telepito():window.open('https://github.com/Bazsoe/rats-frissites/releases/latest');
+let volt=0;try{volt=+localStorage.ratsHid||0}catch{}
+/* magától csak naponta egyszer indul, hogy ne nyisson minden indításkor új letöltést */
+if(Date.now()-volt>864e5){try{localStorage.ratsHid=Date.now()}catch{}setTimeout(le,1200)}else h.textContent='Van új Rats, telepítsd fel!';
+</script></body></html>
